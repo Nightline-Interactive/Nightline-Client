@@ -2,7 +2,7 @@
 
 A launcher for the original PC versions of **Grand Theft Auto III**, **Vice City** and **San Andreas**, by Nightline Interactive.
 
-## [Download the latest version](https://github.com/RaevynDev/Nightline-Client/releases/latest)
+## [Download the latest version](https://github.com/Nightline-Interactive/Nightline-Client/releases/latest)
 
 ## Features
 
@@ -15,7 +15,7 @@ A launcher for the original PC versions of **Grand Theft Auto III**, **Vice City
 
 ## How to install
 
-1. Download `Nightline-Client-<version>-win-x64.zip` from the [latest release](https://github.com/RaevynDev/Nightline-Client/releases/latest).
+1. Download `Nightline-Client-<version>-win-x64.zip` from the [latest release](https://github.com/Nightline-Interactive/Nightline-Client/releases/latest).
 2. Right-click it, choose **Extract All**, and pick a folder such as Documents.
 3. Open **Nightline Client.exe**.
 
